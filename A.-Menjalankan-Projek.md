@@ -8,7 +8,7 @@ Untuk menjalankan projek, pastikan aplikasi-aplikasi ini sudah terinstall dengan
 
 Setelah aplikasi terkait diinstall, bisa dilanjutkan dengan mengikuti step-step berikut.
 
-## 1. Clone repository.  
+# 1. Clone repository.  
 ```bash
 git clone https://github.com/Rizky92/simrs-khanza.git --branch=custom "simrs-khanza-smc"
 ```
@@ -19,7 +19,7 @@ git clone https://github.com/Rizky92/simrs-khanza.git --branch=custom "simrs-kha
 > git clone https://github.com/Rizky92/simrs-khanza.git --branch=custom --depth=1 "simrs-khanza-smc"
 > ```
 
-## 2. Arsip Library
+# 2. Arsip Library
 Download [Arsip Library](https://drive.google.com/drive/folders/1bLKuw8l9k5ElC5dxxlrXijACPLtNmCTg?usp=sharing) yang digunakan oleh projek ini karena ada beberapa perbedaan dengan library bawaan SIMRS Khanza. Kemudian extract arsip librarynya.  
 
 > [!WARNING]
@@ -30,14 +30,14 @@ Download [Arsip Library](https://drive.google.com/drive/folders/1bLKuw8l9k5ElC5d
 Setelah clone selesai dan library sudah diextract, masuk ke folder projek, kemudian buka file `nbproject/project.properties` menggunakan text editor kemudian cari `path.file-reference`. Ganti nilai ini dengan path ke folder tempat library di extract.  
 ![path.file-reference di file project.properties](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_27.png)
 
-## 3. Setup Java Platform
+# 3. Setup Java Platform
 Buka projek dalam Apache NetBeans, kemudian buka properties. Pada bagian library, pastikan `Java Platform` menggunakan [Liberica JDK 17](https://github.com/bell-sw/Liberica/releases?q=17.0&expanded=true).  
 ![Java Platform menggunakan Liberica JDK 17](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_25.png)  
 
 > [!NOTE]
 > Apabila opsi "Liberica JDK 17" tidak ada, silahkan tambahkan dulu sebagai `Java Platform`. Cara menambahkan `Java Platform` bisa dilihat [disini](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/menambah-jdk.md).  
 
-## 4. Import Struktur Database
+# 4. Import Struktur Database
 Import `sik.sql` ke database bernama `sik`. Pastikan database dalam keadaan ***KOSONG***. Apabila database belum ada, silahkan buat terlebih dahulu.  
 ```bash
 mysql -u root sik < sik.sql
@@ -54,11 +54,11 @@ mysql -u root sik < sik_bridging_eklaim.sql
 mysql -u root sik < sik_bridging_satusehat.sql
 ```
 
-## 5. Setup Pengaturan Projek
+# 5. Setup Pengaturan Projek
 Dalam folder projek, masuk ke folder `setting`, copy file `database.xml.example` di tempat menjadi `database.xml`.  
 ![Copy file database.xml.example menjadi database.xml di folder yang sama](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_28.png)
 
-## 6. Setup Report
+# 6. Setup Report
 Install [Jaspersoft Studio 6.8.0](https://drive.google.com/file/d/1l2jNOd7gqmpQK_7NZBNxmUBLI7IwwKQ3/view?usp=drive_link). Setelah instalasi selesai, buka Jaspersoft Studio, kemudian masuk ke menu `File > Import` dan pilih `Project from Folder or Archive`.  
 ![Import folder report di Jaspersoft Studio](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_29.png)  
 ![Pilih "Project from Folder or Archive"](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_30.png)
@@ -69,6 +69,6 @@ Pilih `Directory`, kemudian arahkan ke folder `report` dalam folder projek SIMRS
 Setelah projek `report` terbuka, klik kanan `report` dan pilih `Compile Report`.  
 ![Compile Report](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_32.png)
 
-## 7. Test Run Projek
+# 7. Test Run Projek
 Kembali ke NetBeans. Pastikan projek sudah tidak ada tanda warning. Kemudian klik kanan lalu pilih `Run`.  
 ![Run project](https://raw.githubusercontent.com/Rizky92/SIMRS-Khanza/refs/heads/custom/docs/Screenshot_33.png)
