@@ -1,4 +1,3 @@
-## Menjalankan Projek
 Untuk menjalankan projek, ada beberapa hal yang perlu diketahui.  
 
 ### Requirements
