@@ -1,15 +1,13 @@
-Untuk menjalankan projek, ada beberapa hal yang perlu diketahui.  
+Untuk menjalankan projek, pastikan aplikasi-aplikasi ini sudah terinstall dengan baik.  
 
-# Requirements
 - [XAMPP](https://drive.google.com/file/d/1jQd3j16X_fFfS9Sq-7okpdBBD5ng78K_/view?usp=drive_link)  
 - [Apache NetBeans <= 27](https://netbeans.apache.org/front/main/download/nb27/)  
 - [Liberica JDK 17](https://github.com/bell-sw/Liberica/releases?q=17.0&expanded=true)  
 - [Jaspersoft Studio 6.8.0](https://drive.google.com/file/d/1l2jNOd7gqmpQK_7NZBNxmUBLI7IwwKQ3/view?usp=drive_link)  
 - Library yang digunakan bisa di [download disini](https://drive.google.com/drive/folders/1bLKuw8l9k5ElC5dxxlrXijACPLtNmCTg?usp=sharing)  
 
-Sebelum memulai setup, pastikan aplikasi-aplikasi ini sudah terinstall dengan baik.  
+Setelah aplikasi terkait diinstall, bisa dilanjutkan dengan mengikuti step-step berikut.
 
-# Setup
 ## 1. Clone repository.  
 ```bash
 git clone https://github.com/Rizky92/simrs-khanza.git --branch=custom "simrs-khanza-smc"
