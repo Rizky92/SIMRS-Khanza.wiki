@@ -2,7 +2,7 @@ Untuk menjalankan projek, pastikan aplikasi-aplikasi ini sudah terinstall dengan
 
 - [Apache HTTP Server](https://httpd.apache.org/download.cgi) atau [Nginx](https://nginx.org/en/docs/install.html) <sup>[\[1\]](#note_1)</sup>  
 - [MariaDB ^10](https://mariadb.org/download) <sup>[\[1\]](#note_1)[\[2\]](#note_2)</sup>  
-- [Apache NetBeans ^27](https://netbeans.apache.org/front/main/download/nb27/) <sup>[\[1\]](#note_1)[\[3\]](#note_3)</sup>  
+- [Apache NetBeans ^27](https://netbeans.apache.org/front/main/download/nb27/) <sup>[\[3\]](#note_3)</sup>  
 - [Liberica JDK 17](https://github.com/bell-sw/Liberica/releases?q=17.0&expanded=true)  
 - [Jaspersoft Studio 6.8.0](https://drive.google.com/file/d/1l2jNOd7gqmpQK_7NZBNxmUBLI7IwwKQ3/view?usp=drive_link)  
 - Library yang digunakan bisa di [download disini](https://drive.google.com/drive/folders/1bLKuw8l9k5ElC5dxxlrXijACPLtNmCTg?usp=sharing)  
