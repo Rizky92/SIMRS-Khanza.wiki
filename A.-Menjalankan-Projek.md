@@ -1,16 +1,16 @@
 Untuk menjalankan projek, pastikan aplikasi-aplikasi ini sudah terinstall dengan baik.  
 
-- [Apache HTTP Server](https://httpd.apache.org/download.cgi) atau [Nginx](https://nginx.org/en/docs/install.html)  
-- [MariaDB ^10](https://mariadb.org/download) <sup>[note](#note_mariadb)</sup>  
-- [Apache NetBeans ^27](https://netbeans.apache.org/front/main/download/nb27/) <sup>[note](#note_netbeans)</sup>  
-- [Liberica JDK 17](https://github.com/bell-sw/Liberica/releases?q=17.0&expanded=true) sebagai runtime  
+- [Apache HTTP Server](https://httpd.apache.org/download.cgi) atau [Nginx](https://nginx.org/en/docs/install.html) <sup>[\[1\]](#note_1)</sup>  
+- [MariaDB ^10](https://mariadb.org/download) <sup>[\[1\]](#note_1)[\[2\]](#note_2)</sup>  
+- [Apache NetBeans ^27](https://netbeans.apache.org/front/main/download/nb27/) <sup>[\[1\]](#note_1)[\[3\]](#note_3)</sup>  
+- [Liberica JDK 17](https://github.com/bell-sw/Liberica/releases?q=17.0&expanded=true)  
 - [Jaspersoft Studio 6.8.0](https://drive.google.com/file/d/1l2jNOd7gqmpQK_7NZBNxmUBLI7IwwKQ3/view?usp=drive_link)  
 - Library yang digunakan bisa di [download disini](https://drive.google.com/drive/folders/1bLKuw8l9k5ElC5dxxlrXijACPLtNmCTg?usp=sharing)  
 
 > [!NOTE]
-> - Apabila anda menggunakan Windows, bisa menggunakan [XAMPP](https://drive.google.com/file/d/1jQd3j16X_fFfS9Sq-7okpdBBD5ng78K_/view?usp=drive_link) sebagai pengganti self-build stack.
-> - <div id="note_mariadb"></div>Per 2026-06-01, versi MariaDB terbaru adalah MariaDB 13, namun projek ini belum diuji coba menggunakan MariaDB terbaru.
-> - <div id="note_netbeans"></div>Per 2026-06-01, versi Apache Netbeans terbaru adalah Netbeans 30. Projek ini sudah diuji coba menggunakan Netbeans terbaru, namun agar bisa berjalan dengan baik, netbeans perlu dijalankan pada Java Runtime ^24.
+> 1. <div id="note_1"></div>Apabila anda menggunakan Windows, bisa menggunakan <a href="https://drive.google.com/file/d/1jQd3j16X_fFfS9Sq-7okpdBBD5ng78K_/view?usp=drive_link">XAMPP</a> sebagai pengganti self-build stack.
+> 2. <div id="note_2"></div>Per 2026-06-01, versi MariaDB terbaru adalah MariaDB 13, namun projek ini belum diuji coba menggunakan MariaDB terbaru.
+> 3. <div id="note_3"></div>Per 2026-06-01, versi Apache Netbeans terbaru adalah Netbeans 30. Projek ini sudah diuji coba menggunakan Apache Netbeans terbaru, namun agar bisa berjalan dengan baik, Apache Netbeans perlu dijalankan pada Java Runtime ^24.
 
 Setelah aplikasi terkait diinstall, bisa dilanjutkan dengan mengikuti step-step berikut.
 
